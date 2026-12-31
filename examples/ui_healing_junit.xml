@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuites name="self-healing-ui-benchmark">
+  <testsuite name="SelfHealingBenchmark" tests="15" failures="2" errors="0" skipped="0" time="0.0082">
+    <testcase classname="self_healing_ui.benchmark" name="test_login_submit_renamed_id" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_email_input_moved_to_name" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_password_input_moved_to_name" time="0.0006" />
+    <testcase classname="self_healing_ui.benchmark" name="test_search_bar_renamed_testid" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_add_to_cart_button_testid" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_cart_link_refactored" time="0.0004" />
+    <testcase classname="self_healing_ui.benchmark" name="test_checkout_submit_testid" time="0.0007" />
+    <testcase classname="self_healing_ui.benchmark" name="test_coupon_input_refactored" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_coupon_apply_button_refactored" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_shipping_address_refactored" time="0.0005" />
+    <testcase classname="self_healing_ui.benchmark" name="test_payment_credit_card_radio" time="0.0004" />
+    <testcase classname="self_healing_ui.benchmark" name="test_profile_menu_trigger" time="0.0009" />
+    <testcase classname="self_healing_ui.benchmark" name="test_logout_button_moved" time="0.0006" />
+    <testcase classname="self_healing_ui.benchmark" name="test_deleted_fax_feature_rejected" time="0.0007">
+      <failure type="LocatorNotFoundError" message="NoSuchElementException: waiting for locator('#legacy-fax-order-btn') failed (REJECTED_LOW_CONFIDENCE)">Locator healing rejected: Best match confidence 0.29 below threshold 0.55.
+Status: REJECTED_LOW_CONFIDENCE
+Matches: 0</failure>
+    </testcase>
+    <testcase classname="self_healing_ui.benchmark" name="test_ambiguous_duplicate_promo_rejected" time="0.0005">
+      <failure type="LocatorNotFoundError" message="NoSuchElementException: waiting for locator('#promo-apply-legacy') failed (REJECTED_AMBIGUOUS)">Locator healing rejected: Multiple DOM elements matched with indistinguishable score and text.
+Status: REJECTED_AMBIGUOUS
+Matches: 2</failure>
+    </testcase>
+  </testsuite>
+</testsuites>

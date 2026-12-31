@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "self-healing-ui"
+version = "0.1.0"
+description = "Self-healing UI locator wrapper for Playwright and Selenium with deterministic DOM verification and unified-diff auto-patching."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+
+[project.optional-dependencies]
+playwright = ["playwright>=1.45"]
+selenium = ["selenium>=4.20"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.scripts]
+self-healing-ui = "self_healing_ui.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
